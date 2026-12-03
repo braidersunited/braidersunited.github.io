@@ -35,7 +35,7 @@ OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 WORKER = "https://oobraider-optin.olgaolikovabraider.workers.dev"
 NOINDEX = True   # Erik: noindex bez canonical a hreflang, v indexe ostava len braidersunited.com/ru/
 # whitelist poli verejnej karticky (Tibor 27.10.2026); html/net/alt/noflag su len vykreslenie tych istych poli
-POLIA = {"n", "city", "country", "addr", "lat", "lon", "net", "net_key", "handle", "shown", "url",
+POLIA = {"id", "n", "city", "country", "addr", "lat", "lon", "net", "net_key", "handle", "shown", "url",
          "phone", "lang", "img", "listed", "checked", "pending", "prevzata", "html", "alt", "noflag"}
 DAVKA = 40
 ZAKAZANE = ("workers.dev", "cdn-cgi", "cloudflareinsights")
